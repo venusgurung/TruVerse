@@ -1,3 +1,43 @@
 <resources>
     <string name="app_name">TruVerse</string>
+    <string name="signup_title">Join TruVerse</string>
+    <string name="signup_subtitle">Create your student account to get started</string>
+
+    <string name="hint_name">Full Name</string>
+    <string name="hint_tru_id">TRU ID (e.g. T00123456)</string>
+    <string name="hint_email">Student Email (@tru.ca)</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_course">Course / Program</string>
+    <string name="hint_year">Year of Study</string>
+
+    <string name="label_club_preferences">Club Preferences</string>
+    <string name="btn_signup">Sign Up</string>
+
+    <string name="club_coding">Coding Club</string>
+    <string name="club_ai">AI &amp; Data Science</string>
+    <string name="club_business">Business Society</string>
+    <string name="club_arts">Arts &amp; Culture</string>
+    <string name="club_gaming">Gaming &amp; Esports</string>
+    <string name="club_environmental">Environmental Club</string>
+    <string name="club_sports">Sports &amp; Rec</string>
+
+    <string-array name="course_options">
+        <item>Computer Science</item>
+        <item>Computing Science (BSc)</item>
+        <item>Business Administration (BBA)</item>
+        <item>Bachelor of Arts</item>
+        <item>Bachelor of Science</item>
+        <item>Nursing</item>
+        <item>Engineering Transfer</item>
+        <item>Post-Baccalaureate Diploma</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="year_options">
+        <item>1st Year</item>
+        <item>2nd Year</item>
+        <item>3rd Year</item>
+        <item>4th Year</item>
+        <item>Graduate / Post-Grad</item>
+    </string-array>
 </resources>
